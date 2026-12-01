@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lịch Vạn Niên Và Thời Tiết</title>
+<meta name="description" content="Ứng dụng lịch âm dương, giờ hoàng đạo, văn cúng ngày lễ và thời tiết theo vị trí.">
+<style>
+  :root {
+    --red: #8E120D;
+    --red-dark: #5C0B08;
+    --gold: #F1C777;
+    --cream: #FFF4DC;
+    --ink: #2B1A54;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background: linear-gradient(180deg, var(--red) 0%, var(--red-dark) 100%);
+    color: var(--cream);
+    min-height: 100vh;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 22px 64px; }
+  .hero { display: flex; gap: 22px; align-items: center; flex-wrap: wrap; }
+  .hero img { width: 132px; height: 132px; border-radius: 26px; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+  h1 { font-size: 30px; margin: 0 0 8px; color: var(--gold); letter-spacing: .5px; }
+  .sub { margin: 0; opacity: .92; line-height: 1.6; }
+  .card {
+    background: rgba(255,255,255,.07);
+    border: 1px solid rgba(241,199,119,.35);
+    border-radius: 18px;
+    padding: 22px;
+    margin-top: 28px;
+    backdrop-filter: blur(6px);
+  }
+  h2 { color: var(--gold); font-size: 18px; margin: 0 0 12px; }
+  ul { margin: 0; padding-left: 20px; line-height: 1.9; }
+  a { color: var(--gold); }
+  .btn {
+    display: inline-block;
+    margin-top: 8px;
+    background: linear-gradient(90deg, #FFE9B9, #D8A85C);
+    color: var(--ink);
+    font-weight: 700;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 999px;
+  }
+  footer { margin-top: 36px; font-size: 13px; opacity: .7; line-height: 1.7; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <img src="icon.png" alt="Lịch Vạn Niên Và Thời Tiết">
+    <div>
+      <h1>Lịch Vạn Niên Và Thời Tiết</h1>
+      <p class="sub">Lịch âm dương, giờ hoàng đạo, văn cúng ngày lễ và dự báo thời tiết theo vị trí của bạn.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Tính năng</h2>
+    <ul>
+      <li>Lịch ngày: ngày âm, Can Chi, giờ hoàng đạo</li>
+      <li>Vuốt ngang để chuyển ngày</li>
+      <li>Lịch tháng có ngày âm và ngày lễ</li>
+      <li>Thời tiết theo đúng vị trí, nền trời đổi theo giờ và thời tiết</li>
+      <li>Xem ngày tốt theo 12 trực</li>
+      <li>Văn cúng: mùng 1, rằm, Tết, Giỗ Tổ, Vu Lan, Trung thu…</li>
+    </ul>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.lichvannien2027">Tải trên Google Play</a></p>
+  </div>
+
+  <div class="card">
+    <h2>Thông tin</h2>
+    <p class="sub">
+      Nhà phát triển: Lịch Vạn Niên<br>
+      Liên hệ: <a href="mailto:EMAIL_CUA_BAN@gmail.com">EMAIL_CUA_BAN@gmail.com</a><br>
+      Chính sách quyền riêng tư: <a href="privacy.html">privacy.html</a>
+    </p>
+  </div>
+
+  <footer>
+    Nội dung tử vi, ngày tốt xấu và văn cúng mang tính tham khảo văn hoá dân gian, không thay thế tư vấn chuyên môn.<br>
+    © 2026 Lịch Vạn Niên Và Thời Tiết
+  </footer>
+</div>
+</body>
+</html>
